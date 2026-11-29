@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 build/
 dist/
+build_log.txt
 *.spec.bak
 app.log
 frames/
