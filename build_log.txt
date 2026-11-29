@@ -1,0 +1,59 @@
+236 INFO: PyInstaller: 6.21.0, contrib hooks: 2026.6
+237 INFO: Python: 3.14.6
+273 INFO: Platform: Windows-10-10.0.19045-SP0
+273 INFO: Python environment: C:\Program Files\Python314
+284 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\Saro\\Documents\\secshot-python',
+ 'C:\\Program Files\\Python314\\python314.zip',
+ 'C:\\Program Files\\Python314\\DLLs',
+ 'C:\\Program Files\\Python314\\Lib',
+ 'C:\\Program Files\\Python314',
+ 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages',
+ 'C:\\Program Files\\Python314\\Lib\\site-packages',
+ 'C:\\Users\\Saro\\Documents\\secshot-python']
+1110 INFO: checking Analysis
+1111 INFO: Building Analysis because Analysis-00.toc is non existent
+1111 INFO: Looking for Python shared library...
+1111 INFO: Using Python shared library: C:\Program Files\Python314\python314.dll
+1111 INFO: Running Analysis Analysis-00.toc
+1111 INFO: Target bytecode optimization level: 0
+1111 INFO: Initializing module dependency graph...
+1115 INFO: Initializing module graph hook caches...
+1243 INFO: Analyzing modules for base_library.zip ...
+3198 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+3231 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+4820 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+5644 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+6402 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+12322 INFO: Caching module dependency graph...
+12396 INFO: Analyzing C:\Users\Saro\Documents\secshot-python\main.py
+12447 INFO: Processing standard module hook 'hook-webview.py' from 'C:\\Program Files\\Python314\\Lib\\site-packages\\webview\\__pyinstaller'
+12648 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+12742 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+12753 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+13264 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+14320 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+14543 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+16143 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+16148 INFO: SetuptoolsInfo: initializing cached setuptools info...
+18285 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+18682 INFO: Processing standard module hook 'hook-clr.py' from 'C:\\Program Files\\Python314\\Lib\\site-packages\\pythonnet\\_pyinstaller'
+18854 INFO: Processing standard module hook 'hook-clr_loader.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+19140 INFO: Processing standard module hook 'hook-pycparser.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+19642 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+19679 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+19759 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+19761 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+19790 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+19791 INFO: Setuptools: 'more_itertools' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.more_itertools'!
+20340 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+20930 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+20933 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+20956 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+20957 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+21908 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21909 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+23274 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+23275 INFO: Setuptools: 'wheel' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.wheel'!
+25765 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\PyInstaller\\hooks'
+25942 INFO: Processing standard module hook 'hook-cryptography.py' from 'C:\\Users\\Saro\\AppData\\Roaming\\Python\\Python314\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
